@@ -1,11 +1,11 @@
 # 配置文件
 
 # DeepSeek API配置
-DEEPSEEK_API_KEY = "8ba31e4475834f048c6d8ccc01c35f63"
+DEEPSEEK_API_KEY = ""
 DEEPSEEK_API_URL = "https://api.deepseek.com/v1/chat/completions"
 
 # 邮件配置
-EMAIL_CONFIG = {'smtp_server': 'smtp.qq.com', 'smtp_port': 465, 'sender_email': '3317392714@qq.com', 'sender_password': 'zjsrxnbxjeumchdc', 'receiver_email': '2647937118@qq.com'}
+EMAIL_CONFIG = {'smtp_server': 'smtp.qq.com', 'smtp_port': 465, 'sender_email': 'xxxxx@qq.com', 'xxxxx': 'xxxx', 'receiver_email': 'xxxxx@qq.com'}
 
 # 监控配置
 MONITOR_CONFIG = {'min_interval': 2, 'max_interval': 3, 'daily_report_time': '18:00', 'monitor_start_time': '00:00', 'monitor_end_time': '23:00'}
